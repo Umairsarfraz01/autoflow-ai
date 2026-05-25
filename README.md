@@ -28,7 +28,7 @@ autoflow-ai/
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/autoflow-ai.git
+git clone https://github.com/umairsarfraz01/autoflow-ai.git
 cd autoflow-ai
 open index.html
 ```
