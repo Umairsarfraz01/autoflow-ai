@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AutoFlow AI — Automation Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+</head>
+<body>
+  <div class="dash">
+
+    <div class="header">
+      <div class="header-left">
+        <div class="logo"><i class="ti ti-brain"></i></div>
+        <div>
+          <div class="title">AutoFlow AI</div>
+          <div class="subtitle">Intelligent automation platform</div>
+        </div>
+      </div>
+      <div class="status-badge"><div class="dot"></div> All systems running</div>
+    </div>
+
+    <div class="metrics">
+      <div class="metric-card">
+        <div class="metric-label"><i class="ti ti-bolt"></i> Tasks automated</div>
+        <div class="metric-value">12,847</div>
+        <div class="metric-delta up"><i class="ti ti-trending-up"></i> +18% this week</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label"><i class="ti ti-clock"></i> Time saved</div>
+        <div class="metric-value">340h</div>
+        <div class="metric-delta up"><i class="ti ti-trending-up"></i> +24% this week</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label"><i class="ti ti-check"></i> Success rate</div>
+        <div class="metric-value">98.4%</div>
+        <div class="metric-delta up"><i class="ti ti-trending-up"></i> +1.2% this week</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label"><i class="ti ti-cpu"></i> Active agents</div>
+        <div class="metric-value">7</div>
+        <div class="metric-delta muted">3 idle · 4 busy</div>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title"><i class="ti ti-chart-bar"></i> Pipeline activity</div>
+        <div class="pipeline-list">
+          <div class="pipeline-item"><span class="pipeline-name">Content generation</span><div class="pipeline-bar-bg"><div class="pipeline-bar bar-purple" style="width:87%"></div></div><span class="pipeline-pct">87%</span></div>
+          <div class="pipeline-item"><span class="pipeline-name">Data extraction</span><div class="pipeline-bar-bg"><div class="pipeline-bar bar-teal" style="width:73%"></div></div><span class="pipeline-pct">73%</span></div>
+          <div class="pipeline-item"><span class="pipeline-name">Email automation</span><div class="pipeline-bar-bg"><div class="pipeline-bar bar-blue" style="width:91%"></div></div><span class="pipeline-pct">91%</span></div>
+          <div class="pipeline-item"><span class="pipeline-name">Report generation</span><div class="pipeline-bar-bg"><div class="pipeline-bar bar-amber" style="width:56%"></div></div><span class="pipeline-pct">56%</span></div>
+          <div class="pipeline-item"><span class="pipeline-name">Social scheduling</span><div class="pipeline-bar-bg"><div class="pipeline-bar bar-coral" style="width:65%"></div></div><span class="pipeline-pct">65%</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><i class="ti ti-list"></i> Activity log</div>
+        <div class="log-list">
+          <div class="log-item"><i class="ti ti-check log-icon success-icon"></i><div class="log-text">Email campaign sent to 1,240 contacts</div><div class="log-time">2m ago</div></div>
+          <div class="log-item"><i class="ti ti-brain log-icon info-icon"></i><div class="log-text">GPT-4 generated 12 social media posts</div><div class="log-time">8m ago</div></div>
+          <div class="log-item"><i class="ti ti-check log-icon success-icon"></i><div class="log-text">Data extracted from 45 web sources</div><div class="log-time">15m ago</div></div>
+          <div class="log-item"><i class="ti ti-alert-triangle log-icon warn-icon"></i><div class="log-text">Slack notification delayed — retrying pipeline</div><div class="log-time">22m ago</div></div>
+          <div class="log-item"><i class="ti ti-check log-icon success-icon"></i><div class="log-text">Weekly report auto-generated and delivered</div><div class="log-time">1h ago</div></div>
+          <div class="log-item"><i class="ti ti-check log-icon success-icon"></i><div class="log-text">CRM records updated via data sync agent</div><div class="log-time">1h ago</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card agents-card">
+      <div class="card-title"><i class="ti ti-robot"></i> AI agents</div>
+      <div class="agents">
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon purple"><i class="ti ti-pencil"></i></div><div><div class="agent-name">Content Writer</div><div class="agent-role">GPT-4 powered</div></div></div>
+          <div class="agent-stat"><i class="ti ti-file-text"></i> 3,241 pieces generated</div>
+          <span class="tag tag-busy">Busy</span>
+        </div>
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon teal"><i class="ti ti-mail"></i></div><div><div class="agent-name">Email Agent</div><div class="agent-role">Drip + outreach</div></div></div>
+          <div class="agent-stat"><i class="ti ti-send"></i> 18,490 emails sent</div>
+          <span class="tag tag-active">Active</span>
+        </div>
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon blue"><i class="ti ti-database"></i></div><div><div class="agent-name">Data Extractor</div><div class="agent-role">Web scraping + AI</div></div></div>
+          <div class="agent-stat"><i class="ti ti-link"></i> 12,000+ sources crawled</div>
+          <span class="tag tag-active">Active</span>
+        </div>
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon amber"><i class="ti ti-chart-line"></i></div><div><div class="agent-name">Report Builder</div><div class="agent-role">Auto analytics</div></div></div>
+          <div class="agent-stat"><i class="ti ti-file-analytics"></i> 420 reports created</div>
+          <span class="tag tag-idle">Idle</span>
+        </div>
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon coral"><i class="ti ti-brand-instagram"></i></div><div><div class="agent-name">Social Scheduler</div><div class="agent-role">Multi-platform</div></div></div>
+          <div class="agent-stat"><i class="ti ti-calendar"></i> 870 posts scheduled</div>
+          <span class="tag tag-busy">Busy</span>
+        </div>
+        <div class="agent-card">
+          <div class="agent-header"><div class="agent-icon gray"><i class="ti ti-message-chatbot"></i></div><div><div class="agent-name">Support Bot</div><div class="agent-role">AI chat support</div></div></div>
+          <div class="agent-stat"><i class="ti ti-users"></i> 2,100 queries resolved</div>
+          <span class="tag tag-idle">Idle</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
